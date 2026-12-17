@@ -20,7 +20,6 @@ Penulis: M. Erfan. Tanggal audit: 17 Desember 2026 (16:10-16:16 UTC).
 | Data dan sesi | API live yang sama (20 produk, 4 kategori). Tamu, tanpa token, profil Chrome baru di setiap run |
 | Browser | Google Chrome 158.0.8127.108, `--headless=new` |
 | Lighthouse | 13.8.0, mode **Navigation**, kategori Performance, Accessibility, SEO |
-| Perangkat | Emulasi mobile Moto G Power 412x823, DPR 1,75. Simulated throttling: RTT 150 ms, 1638 Kbps, CPU 4x. Host: Windows 11, Intel Core i7-1355U, 32 GB RAM |
 
 ### Cara versi "before" dan "after" diaudit
 
