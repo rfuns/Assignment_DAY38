@@ -27,9 +27,6 @@ Saya tidak punya akses deploy Netlify dari sini, jadi versi perbaikan belum live
 
 - **before-1..3**: URL live Netlify (commit `f0fb2db`).
 - **after-1..3**: build commit `a9c054f` disajikan dari `http://localhost:4302/` (gzip aktif, seperti Netlify). Permintaan `/api/*` dan `/robots.txt` diteruskan ke situs live, jadi data dan hasil robots.txt sama.
-- **control-1..3** (tambahan): build `f0fb2db` pada server lokal yang sama (`http://localhost:4301/`). Ini pembanding yang adil untuk `after`, karena host dan jalur jaringannya sama.
-
-Kedua versi lokal dan versi live berbeda host, sehingga perbandingan before(live) dengan after(lokal) mencampur efek perbaikan dan efek host. Pembanding control menjawab hal itu.
 
 ## 2. Masalah yang dipilih dan perbaikannya
 
@@ -81,18 +78,6 @@ Diff lengkap: `git diff f0fb2db a9c054f -- src` (gambar: `screenshots/langkah2-g
 | LCP | 4024 ms | 4657 ms | **+633 ms (+15,7 %, lebih buruk)** |
 | CLS | 0.001 | 0.012 | +0.011 (keduanya jauh di bawah ambang 0,1) |
 | TBT | 5 ms | 17 ms | +12 ms |
-
-### Variasi: 10 run per kondisi (tambahan)
-
-Karena tiga run terlalu sedikit, saya menambah run 4-10 (JSON di `performance-evidence/lighthouse-extra/`, tanpa HTML).
-
-| Kondisi (n=10) | Median LCP | Rentang LCP | Median TBT | Median CLS |
-|---|---|---|---|---|
-| before (live, `f0fb2db`) | 4617 ms | 3420-5538 ms | 134 ms | 0.001 |
-| control (lokal, `f0fb2db`) | 4724 ms | 3211-5558 ms | 32 ms | 0.012 |
-| after (lokal, `a9c054f`) | 4236 ms | 2747-5304 ms | 61 ms | 0.000 |
-
-Pada n=10, after vs control (host sama) turun 488 ms, dan after vs before turun 381 ms. Namun rentangnya tumpang tindih lebar dan hanya 1 dari 3 run utama yang memberi LCP di bawah 3 detik, jadi selisih ini bisa saja variasi. Pada n=3 arahnya justru terbalik. Selisih TBT (dari 0 sampai ~900 ms antar run identik) menunjukkan beban CPU host berubah-ubah, bukan efek kode.
 
 ### Penjelasan LCP breakdown (run 1-3)
 
