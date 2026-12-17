@@ -1,0 +1,357 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "title": "Fjallraven - Foldsack No. 1 Backpack, Fits 15 Laptops",
+      "price": 109.95,
+      "description": "Your perfect pack for everyday use and walks in the forest. Stash your laptop (up to 15 inches) in the padded sleeve, your everyday",
+      "category": "men's clothing",
+      "image": "https://fakestoreapi.com/img/81fPKd-2AYL._AC_SL1500_t.png",
+      "rating": {
+        "rate": 3.9,
+        "count": 120
+      }
+    },
+    {
+      "id": 2,
+      "title": "Mens Casual Premium Slim Fit T-Shirts ",
+      "price": 22.3,
+      "description": "Slim-fitting style, contrast raglan long sleeve, three-button henley placket, light weight & soft fabric for breathable and comfortable wearing. And Solid stitched shirts with round neck made for durability and a great fit for casual fashion wear and diehard baseball fans. The Henley style round neckline includes a three-button placket.",
+      "category": "men's clothing",
+      "image": "https://fakestoreapi.com/img/71-3HjGNDUL._AC_SY879._SX._UX._SY._UY_t.png",
+      "rating": {
+        "rate": 4.1,
+        "count": 259
+      }
+    },
+    {
+      "id": 3,
+      "title": "Mens Cotton Jacket",
+      "price": 55.99,
+      "description": "great outerwear jackets for Spring/Autumn/Winter, suitable for many occasions, such as working, hiking, camping, mountain/rock climbing, cycling, traveling or other outdoors. Good gift choice for you or your family member. A warm hearted love to Father, husband or son in this thanksgiving or Christmas Day.",
+      "category": "men's clothing",
+      "image": "https://fakestoreapi.com/img/71li-ujtlUL._AC_UX679_t.png",
+      "rating": {
+        "rate": 4.7,
+        "count": 500
+      }
+    },
+    {
+      "id": 4,
+      "title": "Mens Casual Slim Fit",
+      "price": 15.99,
+      "description": "The color could be slightly different between on the screen and in practice. / Please note that body builds vary by person, therefore, detailed size information should be reviewed below on the product description.",
+      "category": "men's clothing",
+      "image": "https://fakestoreapi.com/img/71YXzeOuslL._AC_UY879_t.png",
+      "rating": {
+        "rate": 2.1,
+        "count": 430
+      }
+    },
+    {
+      "id": 5,
+      "title": "John Hardy Women's Legends Naga Gold & Silver Dragon Station Chain Bracelet",
+      "price": 695,
+      "description": "From our Legends Collection, the Naga was inspired by the mythical water dragon that protects the ocean's pearl. Wear facing inward to be bestowed with love and abundance, or outward for protection.",
+      "category": "jewelery",
+      "image": "https://fakestoreapi.com/img/71pWzhdJNwL._AC_UL640_QL65_ML3_t.png",
+      "rating": {
+        "rate": 4.6,
+        "count": 400
+      }
+    },
+    {
+      "id": 6,
+      "title": "Solid Gold Petite Micropave ",
+      "price": 168,
+      "description": "Satisfaction Guaranteed. Return or exchange any order within 30 days.Designed and sold by Hafeez Center in the United States. Satisfaction Guaranteed. Return or exchange any order within 30 days.",
+      "category": "jewelery",
+      "image": "https://fakestoreapi.com/img/61sbMiUnoGL._AC_UL640_QL65_ML3_t.png",
+      "rating": {
+        "rate": 3.9,
+        "count": 70
+      }
+    },
+    {
+      "id": 7,
+      "title": "White Gold Plated Princess",
+      "price": 9.99,
+      "description": "Classic Created Wedding Engagement Solitaire Diamond Promise Ring for Her. Gifts to spoil your love more for Engagement, Wedding, Anniversary, Valentine's Day...",
+      "category": "jewelery",
+      "image": "https://fakestoreapi.com/img/71YAIFU48IL._AC_UL640_QL65_ML3_t.png",
+      "rating": {
+        "rate": 3,
+        "count": 400
+      }
+    },
+    {
+      "id": 8,
+      "title": "Pierced Owl Rose Gold Plated Stainless Steel Double",
+      "price": 10.99,
+      "description": "Rose Gold Plated Double Flared Tunnel Plug Earrings. Made of 316L Stainless Steel",
+      "category": "jewelery",
+      "image": "https://fakestoreapi.com/img/51UDEzMJVpL._AC_UL640_QL65_ML3_t.png",
+      "rating": {
+        "rate": 1.9,
+        "count": 100
+      }
+    },
+    {
+      "id": 9,
+      "title": "WD 2TB Elements Portable External Hard Drive - USB 3.0 ",
+      "price": 64,
+      "description": "USB 3.0 and USB 2.0 Compatibility Fast data transfers Improve PC Performance High Capacity; Compatibility Formatted NTFS for Windows 10, Windows 8.1, Windows 7; Reformatting may be required for other operating systems; Compatibility may vary depending on user’s hardware configuration and operating system",
+      "category": "electronics",
+      "image": "https://fakestoreapi.com/img/61IBBVJvSDL._AC_SY879_t.png",
+      "rating": {
+        "rate": 3.3,
+        "count": 203
+      }
+    },
+    {
+      "id": 10,
+      "title": "SanDisk SSD PLUS 1TB Internal SSD - SATA III 6 Gb/s",
+      "price": 109,
+      "description": "Easy upgrade for faster boot up, shutdown, application load and response (As compared to 5400 RPM SATA 2.5” hard drive; Based on published specifications and internal benchmarking tests using PCMark vantage scores) Boosts burst write performance, making it ideal for typical PC workloads The perfect balance of performance and reliability Read/write speeds of up to 535MB/s/450MB/s (Based on internal testing; Performance may vary depending upon drive capacity, host device, OS and application.)",
+      "category": "electronics",
+      "image": "https://fakestoreapi.com/img/61U7T1koQqL._AC_SX679_t.png",
+      "rating": {
+        "rate": 2.9,
+        "count": 470
+      }
+    },
+    {
+      "id": 11,
+      "title": "Silicon Power 256GB SSD 3D NAND A55 SLC Cache Performance Boost SATA III 2.5",
+      "price": 109,
+      "description": "3D NAND flash are applied to deliver high transfer speeds Remarkable transfer speeds that enable faster bootup and improved overall system performance. The advanced SLC Cache Technology allows performance boost and longer lifespan 7mm slim design suitable for Ultrabooks and Ultra-slim notebooks. Supports TRIM command, Garbage Collection technology, RAID, and ECC (Error Checking & Correction) to provide the optimized performance and enhanced reliability.",
+      "category": "electronics",
+      "image": "https://fakestoreapi.com/img/71kWymZ+c+L._AC_SX679_t.png",
+      "rating": {
+        "rate": 4.8,
+        "count": 319
+      }
+    },
+    {
+      "id": 12,
+      "title": "WD 4TB Gaming Drive Works with Playstation 4 Portable External Hard Drive",
+      "price": 114,
+      "description": "Expand your PS4 gaming experience, Play anywhere Fast and easy, setup Sleek design with high capacity, 3-year manufacturer's limited warranty",
+      "category": "electronics",
+      "image": "https://fakestoreapi.com/img/61mtL65D4cL._AC_SX679_t.png",
+      "rating": {
+        "rate": 4.8,
+        "count": 400
+      }
+    },
+    {
+      "id": 13,
+      "title": "Acer SB220Q bi 21.5 inches Full HD (1920 x 1080) IPS Ultra-Thin",
+      "price": 599,
+      "description": "21. 5 inches Full HD (1920 x 1080) widescreen IPS display And Radeon free Sync technology. No compatibility for VESA Mount Refresh Rate: 75Hz - Using HDMI port Zero-frame design | ultra-thin | 4ms response time | IPS panel Aspect ratio - 16: 9. Color Supported - 16. 7 million colors. Brightness - 250 nit Tilt angle -5 degree to 15 degree. Horizontal viewing angle-178 degree. Vertical viewing angle-178 degree 75 hertz",
+      "category": "electronics",
+      "image": "https://fakestoreapi.com/img/81QpkIctqPL._AC_SX679_t.png",
+      "rating": {
+        "rate": 2.9,
+        "count": 250
+      }
+    },
+    {
+      "id": 14,
+      "title": "Samsung 49-Inch CHG90 144Hz Curved Gaming Monitor (LC49HG90DMNXZA) – Super Ultrawide Screen QLED ",
+      "price": 999.99,
+      "description": "49 INCH SUPER ULTRAWIDE 32:9 CURVED GAMING MONITOR with dual 27 inch screen side by side QUANTUM DOT (QLED) TECHNOLOGY, HDR support and factory calibration provides stunningly realistic and accurate color and contrast 144HZ HIGH REFRESH RATE and 1ms ultra fast response time work to eliminate motion blur, ghosting, and reduce input lag",
+      "category": "electronics",
+      "image": "https://fakestoreapi.com/img/81Zt42ioCgL._AC_SX679_t.png",
+      "rating": {
+        "rate": 2.2,
+        "count": 140
+      }
+    },
+    {
+      "id": 15,
+      "title": "BIYLACLESEN Women's 3-in-1 Snowboard Jacket Winter Coats",
+      "price": 56.99,
+      "description": "Note:The Jackets is US standard size, Please choose size as your usual wear Material: 100% Polyester; Detachable Liner Fabric: Warm Fleece. Detachable Functional Liner: Skin Friendly, Lightweigt and Warm.Stand Collar Liner jacket, keep you warm in cold weather. Zippered Pockets: 2 Zippered Hand Pockets, 2 Zippered Pockets on Chest (enough to keep cards or keys)and 1 Hidden Pocket Inside.Zippered Hand Pockets and Hidden Pocket keep your things secure. Humanized Design: Adjustable and Detachable Hood and Adjustable cuff to prevent the wind and water,for a comfortable fit. 3 in 1 Detachable Design provide more convenience, you can separate the coat and inner as needed, or wear it together. It is suitable for different season and help you adapt to different climates",
+      "category": "women's clothing",
+      "image": "https://fakestoreapi.com/img/51Y5NI-I5jL._AC_UX679_t.png",
+      "rating": {
+        "rate": 2.6,
+        "count": 235
+      }
+    },
+    {
+      "id": 16,
+      "title": "Lock and Love Women's Removable Hooded Faux Leather Moto Biker Jacket",
+      "price": 29.95,
+      "description": "100% POLYURETHANE(shell) 100% POLYESTER(lining) 75% POLYESTER 25% COTTON (SWEATER), Faux leather material for style and comfort / 2 pockets of front, 2-For-One Hooded denim style faux leather jacket, Button detail on waist / Detail stitching at sides, HAND WASH ONLY / DO NOT BLEACH / LINE DRY / DO NOT IRON",
+      "category": "women's clothing",
+      "image": "https://fakestoreapi.com/img/81XH0e8fefL._AC_UY879_t.png",
+      "rating": {
+        "rate": 2.9,
+        "count": 340
+      }
+    },
+    {
+      "id": 17,
+      "title": "Rain Jacket Women Windbreaker Striped Climbing Raincoats",
+      "price": 39.99,
+      "description": "Lightweight perfet for trip or casual wear---Long sleeve with hooded, adjustable drawstring waist design. Button and zipper front closure raincoat, fully stripes Lined and The Raincoat has 2 side pockets are a good size to hold all kinds of things, it covers the hips, and the hood is generous but doesn't overdo it.Attached Cotton Lined Hood with Adjustable Drawstrings give it a real styled look.",
+      "category": "women's clothing",
+      "image": "https://fakestoreapi.com/img/71HblAHs5xL._AC_UY879_-2t.png",
+      "rating": {
+        "rate": 3.8,
+        "count": 679
+      }
+    },
+    {
+      "id": 18,
+      "title": "MBJ Women's Solid Short Sleeve Boat Neck V ",
+      "price": 9.85,
+      "description": "95% RAYON 5% SPANDEX, Made in USA or Imported, Do Not Bleach, Lightweight fabric with great stretch for comfort, Ribbed on sleeves and neckline / Double stitching on bottom hem",
+      "category": "women's clothing",
+      "image": "https://fakestoreapi.com/img/71z3kpMAYsL._AC_UY879_t.png",
+      "rating": {
+        "rate": 4.7,
+        "count": 130
+      }
+    },
+    {
+      "id": 19,
+      "title": "Opna Women's Short Sleeve Moisture",
+      "price": 7.95,
+      "description": "100% Polyester, Machine wash, 100% cationic polyester interlock, Machine Wash & Pre Shrunk for a Great Fit, Lightweight, roomy and highly breathable with moisture wicking fabric which helps to keep moisture away, Soft Lightweight Fabric with comfortable V-neck collar and a slimmer fit, delivers a sleek, more feminine silhouette and Added Comfort",
+      "category": "women's clothing",
+      "image": "https://fakestoreapi.com/img/51eg55uWmdL._AC_UX679_t.png",
+      "rating": {
+        "rate": 4.5,
+        "count": 146
+      }
+    },
+    {
+      "id": 21,
+      "title": "Pack of 3 Men's Print T-Shirts - Black Burgundy Grey",
+      "price": 59.67,
+      "description": "These easy-care t-shirts are ideal for all your sporty activities. Made from flowy polyester fabric (approx. 160 g/m²), they dry quickly and do not need ironing! They also come with a stylish sports print on the front, and have a loose cut with a ribbed crew neck, short sleeves and a straight hem with double topstitching. 100% polyester. Back length: approx. 29.1 in/74 cm for UK size M. Machine wash at 30°C. Colour: black, burgundy and light grey - Ref.: K7109",
+      "category": "men's clothing",
+      "image": "https://media.atlasformen.com/webmedia/1080by1242/fb/7f/bb/fb7fbb40d422147d683069317bd87ccc.jpg",
+      "rating": {
+        "rate": 0,
+        "count": 0
+      },
+      "sellerId": 1
+    }
+  ],
+  "users": [
+    {
+      "id": 1,
+      "email": "john@gmail.com",
+      "username": "Erfan-beli",
+      "password": "2843b21a46befba3ec027053f9915675:13553b64d138c9f3f9a0f49a1a911bffa0389d359b330d80ee929fb15754e462",
+      "first_name": "john",
+      "last_name": "doe",
+      "phone": "1-570-236-7033",
+      "avatar": "https://i.pravatar.cc/150?img=11",
+      "role": "buyer"
+    },
+    {
+      "id": 2,
+      "email": "morrison@gmail.com",
+      "username": "mor_2314",
+      "password": "38d0eac38d7f51a344bd92a2cf9d8d5c:182109d3a22f4588e9fc417581330d3ce3bb0e0b5487e464f61025bfbc58c4f8",
+      "first_name": "david",
+      "last_name": "morrison",
+      "phone": "1-570-236-7033",
+      "avatar": "https://i.pravatar.cc/150?img=12",
+      "role": "seller"
+    },
+    {
+      "id": 3,
+      "email": "kevin@gmail.com",
+      "username": "Erfan-jual",
+      "password": "61217b46770aa39444776b9866c21ad4:9ec3ee622a4429f9d5f428b577d975e79b0cb514772fd0b7c312cb54e50e0502",
+      "first_name": "kevin",
+      "last_name": "ryan",
+      "phone": "1-567-094-1345",
+      "avatar": "https://i.pravatar.cc/150?img=13",
+      "role": "seller"
+    },
+    {
+      "id": 4,
+      "email": "don@gmail.com",
+      "username": "donero",
+      "password": "314d48748836d312507b238bc26486ba:3234aa912f0034daded00df394671939b2b6971bf2db249f855e243446c96896",
+      "first_name": "don",
+      "last_name": "romer",
+      "phone": "1-765-789-6734",
+      "avatar": "https://i.pravatar.cc/150?img=14",
+      "role": "buyer"
+    },
+    {
+      "id": 5,
+      "email": "derek@gmail.com",
+      "username": "derek",
+      "password": "680dc845bc5a3cd404c81539a618233f:f214ffab3f6aaf9275b9a030818ffda57ba365813964eb0e2490f2c44c03527d",
+      "first_name": "derek",
+      "last_name": "powell",
+      "phone": "1-956-001-1945",
+      "avatar": "https://i.pravatar.cc/150?img=15",
+      "role": "buyer"
+    },
+    {
+      "id": 6,
+      "email": "david_r@gmail.com",
+      "username": "david_r",
+      "password": "696c2dac8868652d61afe23159b68426:efb9f36a366316173b81ff8982338a4661927c4cdd1b78edf9c0ad9935cc00ca",
+      "first_name": "david",
+      "last_name": "russell",
+      "phone": "1-678-345-9856",
+      "avatar": "https://i.pravatar.cc/150?img=16",
+      "role": "buyer"
+    },
+    {
+      "id": 7,
+      "email": "miriam@gmail.com",
+      "username": "snyder",
+      "password": "af93bb7d44e131a3b48e11c6a67c4cf4:6d2ed383de1605cdc4ee6187c500816ac4ae4b8b6d5badf178aaf0c6b783107d",
+      "first_name": "miriam",
+      "last_name": "snyder",
+      "phone": "1-123-943-0563",
+      "avatar": "https://i.pravatar.cc/150?img=17",
+      "role": "buyer"
+    },
+    {
+      "id": 8,
+      "email": "william@gmail.com",
+      "username": "hopkins",
+      "password": "4cb9ba2a874580f2bef839f8342e7ad7:cfd9c8a4d90808eeb111684099cda37eec44b670f073245930a1a43335c20470",
+      "first_name": "william",
+      "last_name": "hopkins",
+      "phone": "1-478-001-0890",
+      "avatar": "https://i.pravatar.cc/150?img=18",
+      "role": "buyer"
+    },
+    {
+      "id": 9,
+      "email": "kate@gmail.com",
+      "username": "kate_h",
+      "password": "7852179237801b13286a82efa804ea32:773f167f8ce126103483cad9ef022bf30ccfa4638136b099e57c4ae8314cc97e",
+      "first_name": "kate",
+      "last_name": "hale",
+      "phone": "1-678-456-1934",
+      "avatar": "https://i.pravatar.cc/150?img=19",
+      "role": "buyer"
+    },
+    {
+      "id": 10,
+      "email": "jimmie@gmail.com",
+      "username": "jimmie_k",
+      "password": "a5d74cafae8e17e92fe92c408d9eaddf:d69c7d934b58a565371ad5c5cd4a66235627b320f85b8a017081a68801adb463",
+      "first_name": "jimmie",
+      "last_name": "klein",
+      "phone": "1-104-001-4567",
+      "avatar": "https://i.pravatar.cc/150?img=20",
+      "role": "buyer"
+    }
+  ]
+}

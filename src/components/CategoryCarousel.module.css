@@ -1,0 +1,149 @@
+/* ── Root container — mengisi ruang di kolom kiri ── */
+.root {
+  position: relative;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  overflow: hidden;
+  height: 150px;
+}
+
+/* ── Fade overlay kiri & kanan ── */
+.fadeLeft,
+.fadeRight {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 56px;
+  pointer-events: none;
+  z-index: 2;
+}
+.fadeLeft {
+  left: 0;
+  background: linear-gradient(to right, var(--color-surface) 20%, transparent);
+}
+.fadeRight {
+  right: 0;
+  background: linear-gradient(to left, var(--color-surface) 20%, transparent);
+}
+
+/* ── Viewport — clip konten ── */
+.viewport {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+
+/* ── Track — baris horizontal, digerakkan via transform ── */
+.track {
+  display: flex;
+  align-items: stretch;
+  gap: 0;
+  will-change: transform;
+  /* lebar dihitung otomatis dari konten */
+}
+
+/* ── Card produk individual ── */
+.card {
+  flex: 0 0 140px;
+  display: flex;
+  flex-direction: column;
+  text-decoration: none;
+  color: inherit;
+  border-right: 1px solid var(--color-border);
+  transition: background 0.15s;
+  cursor: pointer;
+}
+.card:hover {
+  background: var(--color-primary-soft);
+}
+
+.imageWrap {
+  flex: 0 0 90px;
+  height: 90px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px;
+  background: #fff;
+  border-bottom: 1px solid var(--color-border);
+}
+.image {
+  max-height: 100%;
+  max-width: 100%;
+  object-fit: contain;
+}
+
+.info {
+  flex: 1;
+  padding: 6px 10px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 2px;
+  overflow: hidden;
+}
+
+.title {
+  font-size: 0.72rem;
+  font-weight: 600;
+  line-height: 1.3;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  margin: 0;
+  color: var(--color-text);
+}
+
+.meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.price {
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--color-price);
+}
+
+.rating {
+  font-size: 0.7rem;
+  font-weight: 600;
+  color: var(--color-accent);
+}
+
+/* ── Skeleton loading ── */
+.skeletonStrip {
+  display: flex;
+  gap: 0;
+  height: 150px;
+  overflow: hidden;
+}
+
+.skeletonCard {
+  flex: 0 0 140px;
+  height: 100%;
+  border-right: 1px solid var(--color-border);
+  background: linear-gradient(
+    90deg,
+    var(--color-border) 25%,
+    var(--color-bg) 50%,
+    var(--color-border) 75%
+  );
+  background-size: 200% 100%;
+  animation: shimmer 1.4s infinite;
+}
+
+@keyframes shimmer {
+  0%   { background-position: 200% 0; }
+  100% { background-position: -200% 0; }
+}
+
+@media (max-width: 600px) {
+  .root { height: 130px; }
+  .card { flex: 0 0 120px; }
+  .imageWrap { height: 75px; flex: 0 0 75px; }
+}

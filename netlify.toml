@@ -1,0 +1,46 @@
+[build]
+command = "npm run build"
+publish = "dist"
+
+[build.environment]
+NODE_VERSION = "24"
+
+[[redirects]]
+from = "/products/:id"
+to = "/index.html"
+status = 200
+
+[[redirects]]
+from = "/login"
+to = "/index.html"
+status = 200
+
+[[redirects]]
+from = "/register"
+to = "/index.html"
+status = 200
+
+[[redirects]]
+from = "/seller"
+to = "/index.html"
+status = 200
+
+[[redirects]]
+from = "/users"
+to = "/index.html"
+status = 200
+
+[[redirects]]
+from = "/users/:id"
+to = "/index.html"
+status = 200
+
+[[redirects]]
+from = "/ranjang"
+to = "/index.html"
+status = 200
+
+[[redirects]]
+from = "/cart"
+to = "/ranjang"
+status = 301

@@ -1,0 +1,110 @@
+/* Hanya design token & reset global. Styling komponen ada di *.module.css per komponen. */
+:root {
+  --color-primary: #BA6518; /* asli: #4f46e5 alternatif: #f6d6b9 */
+  --color-primary-dark: #955113;
+  --color-accent: #f59e0b;
+  --color-success: #16a34a;
+  --color-danger: #dc2626;
+  --color-bg: #fdf3ea; /* asli: #f5f6fa */
+  --color-surface: #ffffff;
+  --color-text: #1f2937;
+  --color-price: #4f46e5; /* sebelumnya belum di setting */
+  --color-muted: #6b7280;
+  --color-border: #e5e7eb;
+  --color-primary-soft: #fbe6d3;
+  --hover-overlay: rgb(0 0 0 / 0.06);
+  --badge-neutral-bg: #eef0f6;
+  --badge-primary-bg: #fbe3cc;
+  --badge-primary-fg: #955113;
+  --badge-success-bg: #dcfce7;
+  --badge-success-fg: #166534;
+  --badge-warning-bg: #fef3c7;
+  --badge-warning-fg: #92400e;
+  --alert-error-bg: #fef2f2;
+  --alert-error-fg: #991b1b;
+  --alert-error-border: #fecaca;
+  --alert-success-bg: #f0fdf4;
+  --alert-success-fg: #166534;
+  --alert-success-border: #bbf7d0;
+  --alert-info-bg: #eff6ff;
+  --alert-info-fg: #1e40af;
+  --alert-info-border: #bfdbfe;
+  color-scheme: light;
+  --radius: 12px;
+  --shadow: 0 1px 3px rgb(0 0 0 / 0.08), 0 4px 14px rgb(0 0 0 / 0.05);
+  --space: 16px;
+  --font: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+}
+
+/* Mode gelap: aktif lewat <html data-theme="dark"> (diatur oleh ThemeToggle). */
+:root[data-theme='dark'] {
+  --color-primary: #e08a3c;
+  --color-primary-dark: #ba6518;
+  --color-bg: #0f1117;
+  --color-surface: #1a1d27;
+  --color-text: #e5e7eb;
+  --color-muted: #9ca3af;
+  --color-price: #818cf8;
+  --color-border: #2e3342;
+  --color-primary-soft: #3a2614;
+  --hover-overlay: rgb(255 255 255 / 0.08);
+  --shadow: 0 1px 3px rgb(0 0 0 / 0.5), 0 4px 14px rgb(0 0 0 / 0.35);
+  --badge-neutral-bg: #2a2e3b;
+  --badge-primary-bg: #3a2614;
+  --badge-primary-fg: #f6c89a;
+  --badge-success-bg: #14301f;
+  --badge-success-fg: #86efac;
+  --badge-warning-bg: #3a2c0b;
+  --badge-warning-fg: #fcd34d;
+  --alert-error-bg: #3b1518;
+  --alert-error-fg: #fca5a5;
+  --alert-error-border: #7f1d1d;
+  --alert-success-bg: #12301d;
+  --alert-success-fg: #86efac;
+  --alert-success-border: #166534;
+  --alert-info-bg: #14274a;
+  --alert-info-fg: #93c5fd;
+  --alert-info-border: #1e3a8a;
+  color-scheme: dark;
+}
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font);
+  color: var(--color-text);
+  background: var(--color-bg);
+  line-height: 1.5;
+  overflow-x: hidden;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+a {
+  color: inherit;
+}
+
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+}
+
+input::placeholder {
+  font-size: 12px;
+  font-style: italic;
+}

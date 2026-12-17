@@ -1,0 +1,10 @@
+.alert {
+  padding: 10px 14px;
+  border-radius: 10px;
+  font-size: 0.9rem;
+  border: 1px solid;
+  overflow-wrap: anywhere;
+}
+.error { background: var(--alert-error-bg); color: var(--alert-error-fg); border-color: var(--alert-error-border); }
+.success { background: var(--alert-success-bg); color: var(--alert-success-fg); border-color: var(--alert-success-border); }
+.info { background: var(--alert-info-bg); color: var(--alert-info-fg); border-color: var(--alert-info-border); }

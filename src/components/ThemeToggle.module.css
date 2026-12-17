@@ -1,0 +1,65 @@
+
+.wrap {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+
+.option {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 5px 10px;
+  background: transparent;
+  border: 1px solid transparent;
+  border-radius: 8px;
+  cursor: pointer;
+  font-family: inherit;
+  font-size: 0.82rem;
+  font-weight: 500;
+  color: var(--color-muted);
+  line-height: 1;
+  transition: background 0.15s, border-color 0.15s, color 0.15s;
+  white-space: nowrap;
+}
+
+.option:hover {
+  background: var(--color-primary-soft);
+  border-color: var(--color-border);
+  color: var(--color-text);
+}
+
+
+.option[aria-pressed='true'] {
+  color: var(--color-text);
+}
+
+.option:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 2px;
+}
+
+
+.tick {
+  font-size: 0.95rem;
+  line-height: 1;
+  color: var(--color-muted);
+  transition: color 0.15s;
+}
+
+/* Tickmark aktif → warna primary */
+.tick[data-active='true'] {
+  color: var(--color-primary);
+}
+
+
+.icon {
+  font-size: 1rem;
+  line-height: 1;
+}
+
+/* ── Label teks ── */
+.label {
+  font-size: 0.82rem;
+}
