@@ -6,7 +6,7 @@ https://assignmentday30marketplacemerfan.netlify.app/
 Aplikasi marketplace berbasis dengan database JSON lokal.
 Data awal (produk & user) diambil dari [FakeStoreAPI](https://fakestoreapi.com/docs) dan disimpan ke database lokal `server/db.json`.
 
-**Repository:** https://github.com/rfuns/Assignment.Day30.MarketPlace.git
+**Repository:** [https://github.com/rfuns/Assignment.Day30.MarketPlace---Final.git]
 
 ## Persiapan Awal Menjalankan
 
